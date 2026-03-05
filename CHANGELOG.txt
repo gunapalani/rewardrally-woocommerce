@@ -1,0 +1,14 @@
+*** RewardRally Changelog ***
+
+2026-03-05 - version 1.0.0
+* Added - Customer loyalty and engagement platform with customizable rewards points system
+* Added - Gamification features including achievement badges and challenges
+* Added - VIP tier system with exclusive perks and benefits
+* Added - Referral program with automatic tracking and rewards
+* Added - Comprehensive admin dashboard with analytics
+* Added - Customer portal for viewing points and rewards
+* Added - Webhook integration for real-time order processing
+* Added - Coin redemption at checkout
+* Added - Multi-language support with translation ready
+* Update - WooCommerce 3.0+ compatible
+* Update - WordPress 5.0+ compatible
